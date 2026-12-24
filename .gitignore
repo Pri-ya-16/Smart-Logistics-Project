@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.venv313/
+venv/
+env/
+db.sqlite3
+.env
+node_modules/
+dist/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
