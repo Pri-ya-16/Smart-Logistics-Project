@@ -32,7 +32,10 @@ import {
 
 import "./App.css";
 
-const API = "http://127.0.0.1:8000/api";
+const API =
+  import.meta.env.VITE_API_BASE_URL ||
+  "http://127.0.0.1:8000/api";
+  
 
 // These are the exact 33 input features used by your trained model.
 const FEATURE_COLUMNS = [
