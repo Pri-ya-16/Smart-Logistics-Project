@@ -14,7 +14,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 # --------------------------------------------------
 
 SECRET_KEY = os.environ.get(
-    'django-insecure-$q^wp2k^xd_50aspl_y3czf@#ak)m8p^sscp5e(2vfs@c@#ggc',
+    '*********************************************',
     'django-insecure-local-development-key-only'
 )
 
